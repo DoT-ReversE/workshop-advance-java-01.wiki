@@ -4,4 +4,3 @@
 * CircularBuffer(int bufferSize)
 * void add(Object element, boolean overwriteFlg)
 * Object remove()
-* void setBufferSize(int bufferSize)
